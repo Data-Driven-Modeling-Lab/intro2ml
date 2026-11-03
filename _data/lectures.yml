@@ -671,24 +671,38 @@
   assignments:
 - section: Unsupervised Learning
   lecture_number: 18
-  date: Oct 29
-  title: Other Unsupervised Learning Methods
-  subtitle: Hierarchical clustering, Autoencoders, Kernel PCA and others
+  date: Nov 3
+  title: Gaussian Mixtures and Other Unsupervised Methods
+  subtitle: Gaussian mixtures and EM, autoencoders, t-SNE and UMAP, hierarchical clustering
   type: lecture
   duration: 75
-  description: 'Survey of additional unsupervised learning techniques including hierarchical clustering, density-based clustering (DBSCAN), manifold learning, and dimensionality reduction methods.
-
-    '
+  description: Gaussian mixtures and the EM algorithm on the Palmer penguins, then autoencoders against PCA on handwritten digits, t-SNE and UMAP maps of the same digits, and hierarchical clustering.
   materials:
     lecture:
+    - name: Why Does K-Means Split the Penguins Wrong? (Gaussian mixtures and EM)
+      url: https://learn.sematlas.com/slides/gmm_em
+      type: interactive
+    - name: How Few Numbers Does It Take to Draw a Digit? (autoencoders, t-SNE, UMAP, hierarchical clustering)
+      url: https://learn.sematlas.com/slides/autoencoders
+      type: interactive
+    - name: GMM Code Walkthrough
+      url: /materials/notebooks/gmm_em_walkthrough/
+      type: notebook
+    references:
+    - name: Unsupervised Learning Solving Session (Oct 27, open for practice)
+      url: https://learn.sematlas.com/slides/unsup_solving
+      type: interactive
     - name: Unsupervised-Learning-Overview
       url: /materials/assignments/unsupervised-learning-overview.pdf
       type: assignment
+    - name: 2025 PDF slides
+      url: /materials/slides/gmm.pdf
+      type: slides
   references:
   assignments:
 - section: Midterm
   lecture_number: 19
-  date: Nov 3
+  date: Nov 5
   title: Midterm Review
   subtitle: A story-format review of the first half
   type: review
@@ -696,26 +710,12 @@
   description: A story-format review of the first half.
 - section: Midterm
   lecture_number: 20
-  date: Nov 5
+  date: Nov 10
   title: Midterm Exam
   subtitle: In class, 75 minutes
   type: exam
   duration: 75
   description: In class, 75 minutes.
-- section: Unsupervised Learning
-  lecture_number: 21
-  date: Nov 10
-  title: 'Story Session: The Rope as an Instrument'
-  subtitle: Unsupervised discovery on real physical data
-  type: story
-  duration: 75
-  description: Unsupervised discovery on real physical data.
-  materials:
-    lecture:
-    - name: 'Story Session: The Rope as an Instrument'
-      url: https://learn.sematlas.com/slides/rope_as_instrument
-      type: interactive
-      visible: true
 - section: Reinforcement Learning
   lecture_number: 22
   date: Nov 12
