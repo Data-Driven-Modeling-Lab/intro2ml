@@ -481,8 +481,11 @@
   description: The chain rule by hand and on a computation graph, backpropagation from scratch in numpy on real digits, the same network in PyTorch, the symmetry exercise, and what to check when training goes wrong.
   materials:
     lecture:
-    - name: Introduction to Neural Networks slides, from slide 24 (handwritten digits, training, code)
+    - name: Introduction to Neural Networks slides, from slide 24 (training, code)
       url: https://learn.sematlas.com/slides/intro_ml_10n#/24
+      type: interactive
+    - name: Real handwritten digits (now Part 1 of the next deck)
+      url: https://learn.sematlas.com/slides/intro_ml_12n#/digits-data
       type: interactive
     - name: Backpropagation, Hands On
       url: https://learn.sematlas.com/slides/intro_ml_11n
@@ -547,6 +550,17 @@
       type: slides
   references:
   assignments:
+  preparation:
+  - 'Optional: the CNN and RNN cheat sheets and videos listed under Preparation. The deck does not assume them.'
+  takeaways:
+  - A network is a composition of differentiable functions, and backpropagation trains any composition. A new architecture is a choice of pieces, not a new way to learn.
+  - An architecture is an assumption about the data. A right one saves data; a wrong one cannot be learned away. Moved two pixels, our digits fell from 96.5% to 32.8% for the fully connected network and stayed at 94.8% for the convolutional one; rotated 45 degrees, both fail.
+  - Recurrent networks carry a hidden state through a sequence, and their gradient through time vanishes; the LSTM's gated cell lets memory through. On Beirut's temperature memory buys about a tenth of a degree, because tomorrow is mostly in today.
+  - Attention lets every part weigh every other part in one step. It assumes the least, so it needs the most data.
+  study_guide:
+  - 'Go through the deck''s five parts (images, sequences, without labels, relations, the map) and for each architecture write one line: what it assumes about the data, and what happened on our data when the assumption was wrong.'
+  - Use the two-pixel shift and rotation widgets to check the numbers in the takeaways yourself.
+  - Thursday is a hands-on lab with a quiz.
 - section: Deep Learning
   lecture_number: 14
   date: Oct 15
@@ -616,7 +630,7 @@
     '
   materials:
     lecture:
-    - name: 'How Many Numbers Does a Day of Levant Weather Need? (PCA and the SVD)'
+    - name: How Many Numbers Does a Day of Levant Weather Need? (PCA and the SVD)
       url: https://learn.sematlas.com/slides/pca_svd
       type: interactive
     - name: Basic PCA Coding Example
@@ -708,6 +722,31 @@
   type: review
   duration: 75
   description: A story-format review of the first half.
+  preparation:
+  - Reread the takeaways of every session since linear regression and mark the ones you could not explain to a classmate
+  - Bring the questions you still have about the problem sets and quizzes; the session is built around them
+  takeaways:
+  - 'Every model in the course is five choices: a hypothesis, a loss, an optimizer, a regularizer and an evaluation. Naming all five turns most exam questions into one of them.'
+  - 'A loss is a noise model in disguise: Gaussian noise gives least squares, Bernoulli noise gives cross-entropy, and a Gaussian prior on the parameters gives the ridge penalty.'
+  - The normal equations work when the cost is quadratic and the columns of the design matrix are independent; otherwise use ridge or gradient descent, with a step small enough not to overshoot.
+  - 'Training error measures the fit, not the model: choose on a validation set or by k-fold cross-validation, report the test set once, and compare with the honest baseline.'
+  study_guide:
+  - 'Do the worked problems in the review deck with the answers closed, then open them one at a time: the design matrix, the normal equations by hand, a pass of SGD, backpropagation on one number, Naive Bayes with the prior, the likelihood behind ridge'
+  - Answer the twenty practice questions at the end of the deck before opening the hints
+  - 'Write your formula sheet as you go: one sheet, handwritten by you, is allowed in the exam'
+  - The midterm is on Tuesday 10 November, in class, 75 minutes, with a calculator
+  materials:
+    lecture:
+    - name: One Model, Five Choices (midterm review)
+      url: https://learn.sematlas.com/slides/intro_ml_midterm
+      type: interactive
+      visible: false
+    references:
+    - name: CS229 notes, Chapters 1 to 4 and 7 (linear regression, classification, generalized linear models, generative learning, neural networks)
+      url: https://cs229.stanford.edu/main_notes.pdf
+      type: references
+  references:
+  assignments:
 - section: Midterm
   lecture_number: 20
   date: Nov 10
@@ -716,16 +755,47 @@
   type: exam
   duration: 75
   description: In class, 75 minutes.
-- section: Reinforcement Learning
+- section: Midterm
   lecture_number: 22
   date: Nov 12
+  title: Midterm Correction
+  subtitle: The midterm, problem by problem
+  type: review
+  duration: 75
+  description: The midterm, problem by problem.
+- section: Project Progress
+  lecture_number: 23
+  date: Nov 17
+  title: Project Progress Presentations
+  subtitle: Each group presents where its project stands
+  type: project
+  duration: 75
+  description: Each group presents where its project stands.
+- section: Project Progress
+  lecture_number: 24
+  date: Nov 19
+  title: Project Peer Review
+  subtitle: Peer review of the projects
+  type: project
+  duration: 75
+  description: Peer review of the projects.
+- section: Reinforcement Learning
+  lecture_number: 25
+  date: Nov 24
   title: Reinforcement Learning I
-  subtitle: Introduction to RL, MDPs, and value iteration
+  subtitle: Agents, Markov decision processes, the Bellman equation and value iteration
   type: lecture
   duration: 75
-  description: 'Introduction to reinforcement learning paradigm. Covers Markov Decision Processes (MDPs), value functions, and dynamic programming solutions including value and policy iteration.
-
-    '
+  description: What an agent is and what it is trying to do, Markov decision processes, the value of a policy and the Bellman equation, and value iteration when the robot knows the map.
+  takeaways:
+  - An MDP is states, actions, transition probabilities, rewards and a discount. A policy picks an action in every state.
+  - The value of a state is the expected discounted reward from there. For a fixed policy it solves |S| linear equations, the Bellman equation.
+  - 'Value iteration repeats the Bellman update with a max until nothing changes: on our grid, 74 sweeps, and the best trip from (1,1) is worth 94.4.'
+  - 'All of this needs the map: P and R. On Thursday the robot has to do without it.'
+  study_guide:
+  - Go through parts 1 to 3 of the deck again. Before opening the answer slide, redo the first two sweeps of value iteration on the board example by hand.
+  - 'Answer the three questions inside the deck: on the discount, on the Bellman equation, and on the number of sweeps.'
+  - Thursday continues in the same deck, from part 4.
   materials:
     preparation:
     - name: Stanford CS229 lecture 0 - Introduction (starting at minute 49:00)
@@ -737,7 +807,10 @@
     - name: Stanford CS229 lecture 2 - Continuous state MDP
       url: https://www.youtube.com/watch?v=QFu5nuc-S0s&list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU&index=18
       type: references
-    lecture: []
+    lecture:
+    - name: How Does a Robot Learn Its Way Across a Grid Without a Map? (parts 1 to 3)
+      url: https://learn.sematlas.com/slides/reinforcement_learning#/welcome
+      type: interactive
     references:
     - name: 2025 PDF slides
       url: /materials/slides/RL_1.pdf
@@ -745,15 +818,21 @@
   references:
   assignments:
 - section: Reinforcement Learning
-  lecture_number: 23
-  date: Nov 17
+  lecture_number: 26
+  date: Nov 26
   title: Reinforcement Learning II
-  subtitle: Introduction to RL, MDPs, and value iteration
+  subtitle: 'Learning without a map: Q-learning, exploration, policy gradients, and rewards that are gamed'
   type: lecture
   duration: 75
-  description: 'Introduction to reinforcement learning paradigm. Covers Markov Decision Processes (MDPs), value functions, and dynamic programming solutions including value and policy iteration.
-
-    '
+  description: Learning from the robot's own trips when it does not know the map (Q-learning and SARSA), why learning needs exploration, function approximation and policy gradients, and what happens when the reward is not what we meant.
+  takeaways:
+  - 'Without a map, the robot learns from its own trips: count to build P, or update Q directly with one sampled step (SARSA, Q-learning).'
+  - Learning needs exploration. In the league, never exploring scored 22.2 at best and the best setting 61.6.
+  - When states are too many to list, a function stands in for the table; a policy gradient trains the policy itself.
+  - 'An agent optimizes the reward we wrote, not the one we meant: with home paying once the robot parks on the battery. RLHF learns the reward from people, and can be gamed the same way.'
+  study_guide:
+  - Go through parts 4 to 6 of the deck again, and rerun the Q-learning league with your own exploration rate and learning rate.
+  - 'Answer the three questions inside the deck: on the Q-learning target, on the policy gradient, and on the reward the robot games.'
   materials:
     preparation:
     - name: Stanford CS229 lecture 3 - Reward Model and Linear Dynamical Systems
@@ -763,62 +842,16 @@
       url: https://www.youtube.com/watch?v=pLhPQynL0tY&list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU&index=20
       type: references
     lecture:
-    - name: Coding notebook example
-      url: references/value_iteration_new.ipynb
+    - name: How Does a Robot Learn Its Way Across a Grid Without a Map? (parts 4 to 6)
+      url: https://learn.sematlas.com/slides/reinforcement_learning#/part-4
+      type: interactive
+    references:
+    - name: 2025 PDF slides
+      url: /materials/slides/RL_1.pdf
+      type: slides
+    - name: 'Value iteration notebook (2025 version: its rewards and slip probabilities differ from the deck)'
+      url: /materials/references/value_iteration_new/
       type: notebook
-    references:
-    - name: 2025 PDF slides
-      url: Slides/RL_1.pdf
-      type: slides
-  references:
-  assignments:
-- section: Advanced Topics
-  lecture_number: 24
-  date: Nov 19
-  title: Foundation Modeling
-  subtitle: Large-scale models and transfer learning
-  type: lecture
-  duration: 75
-  description: 'Introduction to foundation models - large-scale pre-trained models that can be adapted to various downstream tasks. Covers transfer learning, fine-tuning, and model scaling.
-
-    '
-  materials:
-    lecture: []
-    references:
-    - name: 2025 PDF slides
-      url: /materials/slides/self-supervised-learning.pdf
-      type: slides
-  references:
-  assignments:
-- section: Advanced Topics
-  lecture_number: 25
-  date: Nov 24
-  title: Machine Learning for Modeling Physical Systems
-  subtitle: How does ML apply to science and engineering where some physics-based models are already known?
-  type: lecture
-  duration: 75
-  description: 'Modeling scientific systems with machine learning''
-
-    '''
-  materials:
-    lecture: []
-    references:
-    - name: 2025 PDF slides
-      url: /materials/slides/modeling.pdf
-      type: slides
-  references:
-  assignments:
-- section: Projects and Closing
-  lecture_number: 26
-  date: Nov 26
-  title: Closing Story Session, Review and Exam Prep
-  subtitle: The course in one arc; then review and exam prep
-  type: review
-  duration: 75
-  description: 'The course in one arc.
-
-    Flipped Q and A session.'
-  materials:
   references:
   assignments:
 - section: Projects and Closing
