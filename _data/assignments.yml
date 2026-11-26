@@ -78,11 +78,12 @@
     url: /materials/assignments/hw4-26/
   visible: true           # posted Oct 29 2026
 - id: hw7
-  title: 'Problem Set 5: Reinforcement Learning'
-  release_date: '2026-11-17'
-  due_date: '2026-11-24'
-  description: 'Markov decision processes and reinforcement learning '
+  title: 'Problem Set 5: Reinforcement Learning (optional)'
+  release_date: '2026-11-26'
+  due_date: '2026-12-05'
+  due_time: midnight
+  description: 'Optional. Markov decision processes and reinforcement learning: the convergence of value iteration, and writing real control and decision problems as MDPs'
   links:
   - name: Open
     url: /materials/assignments/hw7/
-  visible: false
+  visible: true           # posted Nov 26 2026

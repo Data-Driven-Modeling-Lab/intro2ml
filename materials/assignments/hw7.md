@@ -6,7 +6,11 @@ permalink: /materials/assignments/hw7/
 ---
 
 
-**Instructions:** Submit the solution as a PDFs and notebooks on the following [submission link](https://lms.aub.edu.lb/mod/assign/view.php?id=2428505)
+This problem set is optional. It is an individual assignment. Review assignment policy regarding collaboration on website before starting.
+
+Deadline: due on **Saturday 5 December at 23:59**.
+
+**Instructions:** Submit the solutions as a zip file containing PDF files and notebooks on Moodle, under Problem Set 5.
 
 ## Problem 1: Proving the Convergence of Value Iteration (50 points)
 
@@ -29,11 +33,11 @@ $$
 \|B(V_1) - B(V_2)\|_\infty \le \gamma \|V_1 - V_2\|_\infty,
 $$
 
-where $\| V \|_{\infty} = \max_{s \in S} \| V(s) \|$.
+where $\lVert V \rVert_{\infty} = \max_{s \in S} \lvert V(s) \rvert$.
 
 b) A vector $V$ is called a fixed point of $B$ if it satisfies $B(V) = V$. Using the result above, prove that $B$ has at most one fixed point; that is, there can be at most one solution to the Bellman equations. You can assume that at least one fixed point exists.
 
-c) Starting from [this example code](https://colab.research.google.com/github/Data-Driven-Modeling-Lab/intro2ml/blob/main/materials/references/value_iteration_new.ipynb), show that V decreases monotonically with each iteration of value iteration.
+c) Starting from [this example code](https://colab.research.google.com/github/Data-Driven-Modeling-Lab/intro2ml/blob/main/materials/references/value_iteration_new.ipynb), or from the [value iteration code of the lecture](https://learn.sematlas.com/slides/reinforcement_learning#/code-vi), show numerically that the largest change in $V$ from one iteration to the next, $\lVert V_{k+1} - V_k \rVert_\infty$, decreases monotonically with each iteration of value iteration.
 
 ## Problem 2: MDPs for Real-World Control and Decision-Making (50 points)
 
@@ -50,8 +54,10 @@ where:
 * $R(s,a)$ is the **reward function**
 * $\gamma$ is the **discount factor**
 
+For each of the scenarios (a) to (e) below:
+
 1. Identify what the **state**, **action**, and **reward** should represent.
-2. Write the sets $ S, A, R $ explicitly
+2. Write $S$, $A$ and $R$ explicitly.
 
 Note that the solutions are not unique. Feel free to consider multiple state, action, and reward functions as long as they are consistent with the problem statement, and briefly explain your choices. 
 
@@ -61,25 +67,25 @@ Here's the pendulum problem you saw in class, with a slightly different state an
 
 A classic control problem involves balancing a pendulum on a moving cart by applying horizontal forces. We keep only **cart position** and **pole angle** as the state. Actions are **discrete force commands** on the cart.
 
-1. **State**: Cart position: $ X=\{x_1,\dots,x_{N_x}\} $, with $ N_x $ being the number of discrete positions. 
+1. **State**: Cart position $ x \in X=\lbrace x_1,\dots,x_{N_x}\rbrace $ and pole angle $ \theta \in \Theta=\lbrace \theta_1,\dots,\theta_{N_\theta}\rbrace $, with $ N_x $ and $ N_\theta $ being the numbers of discrete positions and angles. The state is the pair $ s = (x, \theta) $, so $ S = X \times \Theta $.
 
 2. **Action space (discretized force)**: Choose a small, finite set of forces:
- $$ A=\{-F_{\max},-\tfrac{F_{\max}}{2},0,\tfrac{F_{\max}}{2},F_{\max}\} $$.
+ $$ A=\{-F_{\max},-\tfrac{F_{\max}}{2},0,\tfrac{F_{\max}}{2},F_{\max}\}. $$
 
 3. **Reward function**: Penalize angle deviation: $R(s,a) = -\alpha\theta^{2}, \qquad \alpha>0.$
 
 ---
 
-*Note:* that typically in the pendulum, the transition probability is replaced by a physics model that takes the form $ s_{t+1} = f(s_t, a_t) + \varepsilon_t $, where $ f $ is a function that takes the state and action and returns the next state, and $ \varepsilon_t $ is a noise term. In this problem, you do not need to specify the detailed transition probabilities. You may assume there exists a probability distribution $ P(s' \mid s,a) $ induced by a one-step physics update. The transition probability is given by:
+*Note:* typically in the pendulum, the transition probability is replaced by a physics model that takes the form $ s_{t+1} = f(s_t, a_t) + \varepsilon_t $, where $ f $ is a function that takes the state and action and returns the next state, and $ \varepsilon_t $ is a noise term. In this problem, you do not need to specify the detailed transition probabilities. You may assume there exists a probability distribution $ P(s' \mid s,a) $ induced by a one-step physics update. Without noise ($ \varepsilon_t = 0 $) the update is deterministic, and the transition probability is given by:
 
 $$
 P(s' \mid s,a) = \begin{cases}
-1 & \text{if } s' = f(s,a) + \varepsilon_t \\
+1 & \text{if } s' = f(s,a) \\
 0 & \text{otherwise}
 \end{cases}
 $$
 
-This is the first step for generalizing MDPs to continuous state and action spaces.
+With noise, $ P(s' \mid s,a) $ is the probability that $ f(s,a) + \varepsilon_t $ lands on $ s' $. This is the first step for generalizing MDPs to continuous state and action spaces.
 
 ---
 

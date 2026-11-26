@@ -74,7 +74,7 @@ This course provides a comprehensive introduction to machine learning, covering 
 | **Participation** | 5% | Class engagement, labs, and Slack |
 
 The project's 40% breaks down as pre-proposal 3%, proposal 7%, progress report 5%,
-poster session 10%, and final report 15%.
+final presentation 10%, and final report 15%.
 
 
 **Recommended References:**

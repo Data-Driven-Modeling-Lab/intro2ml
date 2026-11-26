@@ -25,8 +25,8 @@ The project is 40% of the course grade, split across five deliverables.
 | Team formation (post your team on Slack) | | 2026-10-13 | |
 | Proposal (Problem 4 of PS3, PDF on Slack) | 7% | Tuesday 2026-10-20 | Yes |
 | Progress report | 5% | Tuesday 2026-11-17 | Yes |
-| Poster session | 10% | Friday 2026-12-04 | No |
-| Final report | 15% | 2026-12-10 | No |
+| Final presentation | 10% | Thursday 2026-12-03, in class | No |
+| Final report | 15% | Sunday 2026-12-06 | No |
 
 Teams form after the pre-proposals: read the pre-proposals on Slack, comment on the ones you find interesting, then either keep your own project, change it, or join one listed on the channel.
 
@@ -83,7 +83,7 @@ Submission: one PDF per team.
 
 ## Final Report
 
-6–8 pages using the course template, written like a short paper. Suggested structure and grading rubric:
+Due Sunday 6 December. 6–8 pages using the course template, written like a short paper. Suggested structure and grading rubric:
 
 - Title, authors
 - Abstract (≤300 words)
@@ -99,7 +99,7 @@ Also submit minimal supplementary material as needed (e.g., small demo video or 
 
 ## Presentation
 
-A poster session on Friday 4 December. Aim to communicate the problem, approach, and main insights clearly to a general ML audience.
+Final presentations are on Thursday 3 December, in class. Aim to communicate the problem, approach, and main insights clearly to a general ML audience.
 
 ## Resources and Inspiration
 

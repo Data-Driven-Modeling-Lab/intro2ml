@@ -852,6 +852,12 @@
     - name: 'Value iteration notebook (2025 version: its rewards and slip probabilities differ from the deck)'
       url: /materials/references/value_iteration_new/
       type: notebook
+    homework:
+    - name: 'Problem Set 5: Reinforcement Learning'
+      url: /materials/assignments/hw7/
+      type: assignment
+      optional: true
+      description: Optional. Due Saturday 5 December at 23:59.
   references:
   assignments:
 - section: Projects and Closing
