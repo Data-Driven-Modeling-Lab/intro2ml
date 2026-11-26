@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Weekly Notes
+published: false   # the Notes tab came off the site on 2026-11-26; the week 1 note is still linked from the schedule
 ---
 
 <style>
