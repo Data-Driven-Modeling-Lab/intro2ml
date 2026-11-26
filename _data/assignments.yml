@@ -82,7 +82,7 @@
   release_date: '2026-11-26'
   due_date: '2026-12-05'
   due_time: midnight
-  description: 'Optional. Markov decision processes and reinforcement learning: the convergence of value iteration, and writing real control and decision problems as MDPs'
+  description: 'Optional, a bonus on the assignments grade. Markov decision processes and reinforcement learning: the convergence of value iteration, and writing real control and decision problems as MDPs'
   links:
   - name: Open
     url: /materials/assignments/hw7/

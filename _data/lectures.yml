@@ -857,22 +857,35 @@
       url: /materials/assignments/hw7/
       type: assignment
       optional: true
-      description: Optional. Due Saturday 5 December at 23:59.
+      description: Optional, a bonus on the assignments grade. Due Saturday 5 December at 23:59.
+  references:
+  assignments:
+- section: Advanced Topics
+  lecture_number: 27
+  date: Dec 1
+  title: Foundation Models
+  subtitle: Large-scale models and transfer learning
+  type: lecture
+  duration: 75
+  description: 'Foundation models: large pre-trained models that can be adapted to many downstream tasks. Self-supervised pre-training, transfer learning and fine-tuning.'
+  materials:
+    lecture: []
+    references:
+    - name: 2025 PDF slides
+      url: /materials/slides/self-supervised-learning.pdf
+      type: slides
   references:
   assignments:
 - section: Projects and Closing
-  lecture_number: 27
-  date: Dec 1
-  title: Project Presentations I
-  subtitle: Final project presentations
-  type: project
-  duration: 75
-  description: Final project presentations.
-- section: Projects and Closing
   lecture_number: 28
   date: Dec 3
-  title: Project Presentations II and Course Close
+  title: Final Project Presentations and Course Close
   subtitle: Final presentations and farewell
   type: project
   duration: 75
-  description: Final presentations and farewell.
+  description: Final project presentations, in class, and the close of the course.
+  preparation:
+  - 'Prepare your team''s final presentation. Aim to communicate the problem, approach, and main insights clearly to a general ML audience. See the project page: https://intro2ml.com/project/'
+  study_guide:
+  - 'The final report is due Sunday 6 December at 23:59. Its structure and rubric are on the project page: https://intro2ml.com/project/'
+  - 'Problem Set 5 is optional, counts as a bonus on the assignments grade, and is due Saturday 5 December at 23:59: https://intro2ml.com/materials/assignments/hw7/'

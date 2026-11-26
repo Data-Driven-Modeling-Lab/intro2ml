@@ -6,7 +6,7 @@ permalink: /materials/assignments/hw7/
 ---
 
 
-This problem set is optional. It is an individual assignment. Review assignment policy regarding collaboration on website before starting.
+This problem set is optional: it counts as a bonus on the assignments grade. It is an individual assignment. Review assignment policy regarding collaboration on website before starting.
 
 Deadline: due on **Saturday 5 December at 23:59**.
 
