@@ -1,5 +1,5 @@
 ---
-title: "Track 3: can a recurrent network beat "tomorrow is like today"?"
+title: "Track 3: can a recurrent network beat \"tomorrow is like today\"?"
 layout: note
 category: "Jupyter Notebook"
 permalink: /materials/notebooks/lab_rnn_beirut/

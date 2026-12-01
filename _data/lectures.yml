@@ -864,18 +864,46 @@
   lecture_number: 27
   date: Dec 1
   title: Foundation Models
-  subtitle: Large-scale models and transfer learning
+  subtitle: Attention, transformers and large language models
   type: lecture
   duration: 75
-  description: 'Foundation models: large pre-trained models that can be adapted to many downstream tasks. Self-supervised pre-training, transfer learning and fine-tuning.'
+  description: 'Self-supervised pre-training on the next word, attention and the transformer, and how a pre-trained model is adapted to a new task: a prompt, a linear head, or fine-tuning.'
   materials:
-    lecture: []
+    lecture:
+    - name: How Does a Machine Decide Which Words Matter? (attention, transformers and large language models)
+      url: https://learn.sematlas.com/slides/foundation_models
+      type: interactive
+    practice:
+    - name: Practice questions on this lecture, with the rest of the practice for the final exam
+      url: https://learn.sematlas.com/practice/intro_ml
+      type: interactive
+      description: The questions on this lecture open on Wednesday 2 December.
     references:
+    - name: CS229 notes, Chapters 15 to 17 (foundation models, contrastive learning, large language models and the transformer)
+      url: https://cs229.stanford.edu/main_notes.pdf
+      type: references
+    - name: The Illustrated Transformer, by Jay Alammar
+      url: https://jalammar.github.io/illustrated-transformer/
+      type: references
+    - name: Attention in transformers, step by step (3Blue1Brown, video)
+      url: https://www.youtube.com/watch?v=eMlx5fFNoYc
+      type: references
     - name: 2025 PDF slides
       url: /materials/slides/self-supervised-learning.pdf
       type: slides
   references:
   assignments:
+  takeaways:
+  - The label is free. Hide the next word and every sentence ever written becomes training data.
+  - Words are vectors, and attention moves them. Each word matches its query against the keys of the other words, a softmax turns the scores into weights, and the new vector is the weighted sum of their values.
+  - 'Who may look at whom gives the three machines: every word (BERT), only the words before (GPT), across to another sequence (translation, images).'
+  - 'Pre-train once, adapt many times: a prompt, a linear head, or fine-tuning, depending on how many labels you have.'
+  - The model learns how text goes, not what is true. It can loop, cite a source that does not exist, and repeat the biases of what it read.
+  study_guide:
+  - 'Go through the deck again. The slides marked Deep Dive were left out of the lecture: positions, the full transformer block, linear probes and fine-tuning, the contrastive loss.'
+  - 'Redo the attention example of part 3 by hand: the scores from the dot products, the softmax, then the weighted sum of the values.'
+  - Answer the four questions inside the deck.
+  - Then try the practice questions on this lecture, linked under Practice below. They open on Wednesday 2 December.
 - section: Projects and Closing
   lecture_number: 28
   date: Dec 3
@@ -889,3 +917,9 @@
   study_guide:
   - 'The final report is due Sunday 6 December at 23:59. Its structure and rubric are on the project page: https://intro2ml.com/project/'
   - 'Problem Set 5 is optional, counts as a bonus on the assignments grade, and is due Saturday 5 December at 23:59: https://intro2ml.com/materials/assignments/hw7/'
+  materials:
+    final_exam:
+    - name: Practice questions for the final exam (multiple choice and numeric, every answer explained)
+      url: https://learn.sematlas.com/practice/intro_ml
+      type: interactive
+      description: Every topic of the semester, drawn from past exams and from this semester's lectures.

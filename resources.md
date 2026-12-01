@@ -36,7 +36,7 @@ mathjax: true
 #### Lebanese Data Sources
 - **[AUB Faculty of Health Sciences - Public Health Datasets](https://www.aub.edu.lb/fhs/phaw/Pages/datasets.aspx)**
 - **[Open Map Lebanon - Open Data](https://openmaplebanon.org/open-data)**
-- **[Central Administration of Statistics - Lebanon](http://www.cas.gov.lb/index.php/statistical-yearbook)**
+- **[Central Administration of Statistics - Lebanon](https://www.cas.gov.lb/)**
 
 #### General Machine Learning Datasets
 - **[UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/index.php)** - Classic ML datasets
