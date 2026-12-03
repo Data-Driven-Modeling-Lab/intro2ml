@@ -68,7 +68,7 @@ This course provides a comprehensive introduction to machine learning, covering 
 |-----------|---------|-------------|
 | **Project** | 40% | Group ML project, in five deliverables |
 | **Assignments** | 20% | 7-9 assignments |
-| **Final Exam** | 15% | Date: TBD. [Practice questions](https://learn.sematlas.com/practice/intro_ml) |
+| **Final Exam** | 15% | Thursday, Dec 10, at 13:00. [Practice questions](https://learn.sematlas.com/practice/intro_ml) |
 | **Midterm** | 10% | Tuesday, Nov 10, in class (75 minutes) |
 | **Quizzes** | 10% | Short conceptual assessments |
 | **Participation** | 5% | Class engagement, labs, and Slack |
